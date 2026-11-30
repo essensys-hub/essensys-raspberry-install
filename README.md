@@ -742,7 +742,9 @@ sudo apt update && sudo apt upgrade -y
 
 ## Support
 
-Pour toute question ou problème, consultez :
+Contact : [support@essensys.fr](mailto:support@essensys.fr) — signalement de bug ou d'incident (compte requis) : [www.essensys.fr/signaler](https://www.essensys.fr/signaler).
+
+Pour toute question ou problème, consultez aussi :
 - La documentation du backend : `essensys-server-backend/README.md`
 - La documentation du frontend : `essensys-server-frontend/README.md`
 - La documentation Traefik : `traefik-config/README.md`
